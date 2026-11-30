@@ -1,0 +1,46 @@
+{
+  "name": "opencode-shell-run",
+  "version": "0.1.0",
+  "description": "OpenCode Desktop GUI plugin: run shell code blocks from chat with a Run button, then let the agent continue on the output.",
+  "keywords": [
+    "opencode",
+    "opencode-plugin",
+    "gui-plugin",
+    "shell",
+    "bash",
+    "run-button"
+  ],
+  "license": "MIT",
+  "author": "ryus1234",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ryus1234/opencode-shell-run.git"
+  },
+  "homepage": "https://github.com/ryus1234/opencode-shell-run#readme",
+  "bugs": {
+    "url": "https://github.com/ryus1234/opencode-shell-run/issues"
+  },
+  "type": "module",
+  "exports": {
+    "./gui-experimental": "./dist/gui-experimental.cjs"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "vite build && mv -f dist/.gui-experimental.cjs.tmp dist/gui-experimental.cjs",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@opencode/plugin": "2.4.3"
+  },
+  "devDependencies": {
+    "solid-js": "^1.9.0",
+    "typescript": "^5.9.0",
+    "vite": "^7.0.0",
+    "vite-plugin-solid": "^2.11.0"
+  }
+}
