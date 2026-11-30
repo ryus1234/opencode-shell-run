@@ -1,6 +1,6 @@
 {
   "name": "opencode-shell-run",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "OpenCode Desktop GUI plugin: run shell code blocks from chat with a Run button, then let the agent continue on the output.",
   "keywords": [
     "opencode",
@@ -31,7 +31,7 @@
     "LICENSE"
   ],
   "scripts": {
-    "build": "vite build && mv -f dist/.gui-experimental.cjs.tmp dist/gui-experimental.cjs",
+    "build": "vite build && node -e \"require('node:fs').renameSync('dist/.gui-experimental.cjs.tmp', 'dist/gui-experimental.cjs')\"",
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
